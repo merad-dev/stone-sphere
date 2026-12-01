@@ -173,42 +173,49 @@
       flex-wrap: wrap;
     }
 
-    .btn-play {
-      display: inline-block;
-      text-decoration: none;
-      background: var(--pink);
-      color: var(--ink);
-      border: 3px solid var(--ink);
-      border-radius: 16px;
-      padding: 13px 26px;
-      font-weight: 800;
-      font-size: 1.08rem;
-      box-shadow: 4px 4px 0 var(--ink);
-      transition: transform 0.12s ease, box-shadow 0.12s ease;
-    }
-
-    .btn-play:hover {
-      transform: translate(-1px, -1px);
-      box-shadow: 5px 5px 0 var(--ink);
-    }
-
+    .btn-try,
+    .btn-play,
     .btn-store {
       display: inline-block;
       text-decoration: none;
-      background: var(--yellow);
       color: var(--ink);
       border: 3px solid var(--ink);
       border-radius: 16px;
-      padding: 13px 22px;
       font-weight: 800;
-      font-size: 1.05rem;
       box-shadow: 4px 4px 0 var(--ink);
       transition: transform 0.12s ease, box-shadow 0.12s ease;
     }
 
+    .btn-try {
+      background: var(--green);
+      padding: 13px 26px;
+      font-size: 1.08rem;
+    }
+
+    .btn-play {
+      background: var(--pink);
+      padding: 13px 26px;
+      font-size: 1.08rem;
+    }
+
+    .btn-store {
+      background: var(--yellow);
+      padding: 13px 22px;
+      font-size: 1.05rem;
+    }
+
+    .btn-try:hover,
+    .btn-play:hover,
     .btn-store:hover {
       transform: translate(-1px, -1px);
       box-shadow: 5px 5px 0 var(--ink);
+    }
+
+    .btn-try:active,
+    .btn-play:active,
+    .btn-store:active {
+      transform: translate(2px, 2px);
+      box-shadow: 1px 1px 0 var(--ink);
     }
 
     .section {
@@ -345,6 +352,9 @@
           لعبة أركيد برسوميات دفترية مرحة حيث تتحكم بكرة حجرية لتجاوز المنصات وجمع العملات وتحقيق أعلى مسافة على هاتفك.
         </p>
         <div class="cta-group">
+          <a class="btn-try" id="tryBtn" href="stone-sphere.html">
+            تجربة اللعبة
+          </a>
           <a class="btn-play" id="downloadBtn" href="https://github.com/merad-dev/stone-sphere/releases/latest" target="_blank" rel="noopener">
             تحميل APK للأندرويد
           </a>
@@ -427,6 +437,7 @@
         btn: "English",
         heroTag: "اقفز • اجمع العملات • واصمد",
         heroDesc: "لعبة أركيد برسوميات دفترية مرحة حيث تتحكم بكرة حجرية لتجاوز المنصات وجمع العملات وتحقيق أعلى مسافة على هاتفك.",
+        tryBtn: "تجربة اللعبة",
         downloadBtn: "تحميل APK للأندرويد",
         repoBtn: "صفحة GitHub",
         shotsTitle: "لقطات من اللعبة",
@@ -454,6 +465,7 @@
         btn: "العربية",
         heroTag: "Jump • Collect Coins • Survive",
         heroDesc: "A playful doodle arcade game where you bounce a stone sphere across platforms, collect coins, and chase your best distance.",
+        tryBtn: "Try the Game",
         downloadBtn: "Download Android APK",
         repoBtn: "GitHub Repo",
         shotsTitle: "In-Game Screenshots",
@@ -488,6 +500,7 @@
       document.getElementById("langToggle").textContent = t.btn;
       document.getElementById("heroTag").textContent = t.heroTag;
       document.getElementById("heroDesc").textContent = t.heroDesc;
+      document.getElementById("tryBtn").textContent = t.tryBtn;
       document.getElementById("downloadBtn").textContent = t.downloadBtn;
       document.getElementById("repoBtn").textContent = t.repoBtn;
       document.getElementById("shotsTitle").textContent = t.shotsTitle;
